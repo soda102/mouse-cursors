@@ -1,0 +1,40 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%hand%,%10%\%CUR_DIR%\%unavail%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%"
+
+[Scheme.Cur]
+reydau_normal.ani
+reydau_link.ani
+reydau_working.ani
+reydau_busy.ani
+reydau_text.ani
+reydau_move.ani
+reydau_unavailable.ani
+
+[Strings]
+CUR_DIR     = "Cursors\ReyDau"
+SCHEME_NAME = "Rey Dau Pixel Cursors"
+pointer     = "reydau_normal.ani"
+help        = "reydau_normal.ani"
+work        = "reydau_working.ani"
+busy        = "reydau_busy.ani"
+cross       = "reydau_normal.ani"
+text        = "reydau_text.ani"
+hand        = "reydau_normal.ani"
+unavail     = "reydau_unavailable.ani"
+vert        = "reydau_move.ani"
+horz        = "reydau_move.ani"
+dgn1        = "reydau_move.ani"
+dgn2        = "reydau_move.ani"
+move        = "reydau_move.ani"
+alternate   = "reydau_normal.ani"
+link        = "reydau_link.ani"

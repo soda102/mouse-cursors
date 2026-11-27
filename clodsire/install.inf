@@ -1,0 +1,48 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%hand%,%10%\%CUR_DIR%\%unavail%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%"
+
+[Scheme.Cur]
+clodsire_normal.ani
+clodsire_help.ani
+clodsire_working.ani
+clodsire_busy.ani
+clodsire_precision.ani
+clodsire_text.ani
+clodsire_handwriting.ani
+clodsire_unavailable.ani
+clodsire_resize_ns.ani
+clodsire_resize_ew.ani
+clodsire_resize_nwse.ani
+clodsire_resize_nesw.ani
+clodsire_move.ani
+clodsire_alternate.ani
+clodsire_link.ani
+
+[Strings]
+CUR_DIR     = "Cursors\Clodsire"
+SCHEME_NAME = "Clodsire Pixel Cursors"
+pointer     = "clodsire_normal.ani"
+help        = "clodsire_help.ani"
+work        = "clodsire_working.ani"
+busy        = "clodsire_busy.ani"
+cross       = "clodsire_precision.ani"
+text        = "clodsire_text.ani"
+hand        = "clodsire_handwriting.ani"
+unavail     = "clodsire_unavailable.ani"
+vert        = "clodsire_resize_ns.ani"
+horz        = "clodsire_resize_ew.ani"
+dgn1        = "clodsire_resize_nwse.ani"
+dgn2        = "clodsire_resize_nesw.ani"
+move        = "clodsire_move.ani"
+alternate   = "clodsire_alternate.ani"
+link        = "clodsire_link.ani"

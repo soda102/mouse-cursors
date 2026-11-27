@@ -1,0 +1,48 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%hand%,%10%\%CUR_DIR%\%unavail%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%"
+
+[Scheme.Cur]
+clodsire_shiny_normal.ani
+clodsire_shiny_help.ani
+clodsire_shiny_working.ani
+clodsire_shiny_busy.ani
+clodsire_shiny_precision.ani
+clodsire_shiny_text.ani
+clodsire_shiny_handwriting.ani
+clodsire_shiny_unavailable.ani
+clodsire_shiny_resize_ns.ani
+clodsire_shiny_resize_ew.ani
+clodsire_shiny_resize_nwse.ani
+clodsire_shiny_resize_nesw.ani
+clodsire_shiny_move.ani
+clodsire_shiny_alternate.ani
+clodsire_shiny_link.ani
+
+[Strings]
+CUR_DIR     = "Cursors\ClodsireShiny"
+SCHEME_NAME = "Clodsire Shiny Pixel Cursors"
+pointer     = "clodsire_shiny_normal.ani"
+help        = "clodsire_shiny_help.ani"
+work        = "clodsire_shiny_working.ani"
+busy        = "clodsire_shiny_busy.ani"
+cross       = "clodsire_shiny_precision.ani"
+text        = "clodsire_shiny_text.ani"
+hand        = "clodsire_shiny_handwriting.ani"
+unavail     = "clodsire_shiny_unavailable.ani"
+vert        = "clodsire_shiny_resize_ns.ani"
+horz        = "clodsire_shiny_resize_ew.ani"
+dgn1        = "clodsire_shiny_resize_nwse.ani"
+dgn2        = "clodsire_shiny_resize_nesw.ani"
+move        = "clodsire_shiny_move.ani"
+alternate   = "clodsire_shiny_alternate.ani"
+link        = "clodsire_shiny_link.ani"
